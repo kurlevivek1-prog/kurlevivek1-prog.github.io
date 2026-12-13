@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alex Rivera · Portfolio</title>
+  <title>Vivek Kurle · VLSI &amp; RTL Portfolio</title>
   <!-- Font Awesome for icons (free) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
   <style>
@@ -487,11 +487,11 @@
     <!-- HEADER -->
     <header>
       <div class="logo">
-        <i class="fas fa-code"></i> Vivek Kurle
+        <i class="fas fa-microchip"></i> Vivek Kurle
       </div>
       <nav>
-        <a href="#work">Work</a>
-        <a href="#about">About</a>
+        <a href="#work">Projects</a>
+        <a href="#about">About &amp; Skills</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
@@ -499,17 +499,17 @@
     <!-- HERO -->
     <section class="hero">
       <div class="hero-content">
-        <span class="badge"><i class="fas fa-rocket" style="margin-right: 6px;"></i> Available for freelance</span>
-        <h1>Building digital <span>experiences</span> that stand out</h1>
-        <p>Full-stack developer & designer crafting clean, functional, and delightful web products.</p>
+        <span class="badge"><i class="fas fa-microchip" style="margin-right: 6px;"></i> Open to 6-Month VLSI Internships (Jan–Jun 2027)</span>
+        <h1>Designing <span>Silicon, RTL</span> &amp; Mixed-Signal ICs</h1>
+        <p>Final-year Electronics &amp; Telecommunication engineer at VIT Mumbai specializing in Verilog RTL, SystemVerilog verification, FPGA SoC peripherals, and 180nm CMOS analog design.</p>
         <div class="btn-group">
-          <a href="#work" class="btn btn-primary"><i class="fas fa-arrow-down"></i> View projects</a>
-          <a href="#contact" class="btn btn-outline"><i class="fas fa-paper-plane"></i> Let's talk</a>
+          <a href="#work" class="btn btn-primary"><i class="fas fa-arrow-down"></i> View VLSI Projects</a>
+          <a href="https://github.com/kurlevivek1-prog" target="_blank" rel="noopener" class="btn btn-outline"><i class="fab fa-github"></i> GitHub Profile</a>
         </div>
       </div>
       <div class="hero-avatar">
         <div class="avatar-circle">
-          <i class="fas fa-user-astronaut"></i>
+          <i class="fas fa-microchip"></i>
         </div>
       </div>
     </section>
@@ -517,50 +517,50 @@
     <!-- PROJECTS SECTION -->
     <section class="projects" id="work">
       <div class="section-title">
-        <i class="fas fa-layer-group"></i> Featured projects
+        <i class="fas fa-layer-group"></i> Featured VLSI Projects
       </div>
-      <div class="section-sub">A selection of recent work — from web apps to design systems.</div>
+      <div class="section-sub">Synthesizable RTL cores, SystemVerilog verification, RISC-V SoC peripherals, and 180nm CMOS analog IC design.</div>
       
       <div class="project-grid">
         <!-- project 1 -->
         <div class="project-card">
-          <div class="project-icon"><i class="fas fa-chart-line"></i></div>
-          <h3>Flowboard</h3>
-          <p>Analytics dashboard for product teams with real-time data and custom reports.</p>
+          <div class="project-icon"><i class="fas fa-network-wired"></i></div>
+          <h3>AXI4-Lite to PCIe Link Bridge</h3>
+          <p>Dual-clock bridge (100 MHz AXI4-Lite ↔ 71.4 MHz Link) with Gray-code Async CDC FIFO, SystemVerilog CRV + 8 SVA assertions (81/81 pass), and Spartan-7 Vivado implementation (WNS +6.155 ns, 71 mW).</p>
           <div class="tech-tags">
-            <span>React</span><span>D3</span><span>Node</span>
+            <span>Verilog RTL</span><span>SystemVerilog / SVA</span><span>Async CDC</span><span>Vivado</span>
           </div>
-          <a href="#" class="project-link">Live demo <i class="fas fa-arrow-right"></i></a>
+          <a href="https://github.com/kurlevivek1-prog/AXI4Lite_PCIe_Style_Link_Layer_Bridge" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
         </div>
         <!-- project 2 -->
         <div class="project-card">
-          <div class="project-icon"><i class="fas fa-palette"></i></div>
-          <h3>Lumina UI</h3>
-          <p>Open-source design system with 40+ components, fully accessible and themable.</p>
+          <div class="project-icon"><i class="fas fa-microchip"></i></div>
+          <h3>VSDSquadron RISC-V SoC IPs</h3>
+          <p>Designed memory-mapped Multi-Register GPIO IP and 32-bit Programmable Timer IP with 16-bit prescaler, simulated in Icarus Verilog / GTKWave, and validated on VSDSquadron FPGA with C drivers.</p>
           <div class="tech-tags">
-            <span>Vue</span><span>Storybook</span><span>SCSS</span>
+            <span>RISC-V</span><span>Verilog</span><span>Icarus Verilog</span><span>GTKWave</span>
           </div>
-          <a href="#" class="project-link">Documentation <i class="fas fa-arrow-right"></i></a>
+          <a href="https://github.com/kurlevivek1-prog/VSDSquadron-FPGA-Mini-Internship" target="_blank" rel="noopener" class="project-link">View on GitHub <i class="fas fa-arrow-right"></i></a>
         </div>
         <!-- project 3 -->
         <div class="project-card">
-          <div class="project-icon"><i class="fas fa-mobile-alt"></i></div>
-          <h3>FitTrack</h3>
-          <p>Cross-platform fitness tracker with offline sync and social challenges.</p>
+          <div class="project-icon"><i class="fas fa-exchange-alt"></i></div>
+          <h3>PCIe Gen1/Gen2 LTSSM Controller</h3>
+          <p>6-month RTL Design internship project at Namaste FPGA Technology: designed RX/TX LTSSM handshake coordination controller, link training FSM, and lane initialization sequencing in Verilog.</p>
           <div class="tech-tags">
-            <span>Flutter</span><span>Firebase</span><span>REST</span>
+            <span>PCIe Gen1/Gen2</span><span>LTSSM FSM</span><span>Verilog</span><span>FPGA</span>
           </div>
-          <a href="#" class="project-link">Case study <i class="fas fa-arrow-right"></i></a>
+          <a href="https://linkedin.com/in/vivek-kurle-b045462b4" target="_blank" rel="noopener" class="project-link">Experience details <i class="fas fa-arrow-right"></i></a>
         </div>
         <!-- project 4 -->
         <div class="project-card">
-          <div class="project-icon"><i class="fas fa-store"></i></div>
-          <h3>MarketNode</h3>
-          <p>Headless e‑commerce storefront with instant search and cart persistence.</p>
+          <div class="project-icon"><i class="fas fa-wave-square"></i></div>
+          <h3>180nm Switched-Capacitor ANN</h3>
+          <p>Designed a 5-neuron feedforward analog neural network in Cadence Virtuoso featuring OTA input layer, Miller-compensated OPA, and current-mode softmax achieving &lt;10 µs inference without ADC.</p>
           <div class="tech-tags">
-            <span>Next.js</span><span>GraphQL</span><span>Tailwind</span>
+            <span>Cadence Virtuoso</span><span>180nm CMOS</span><span>Analog IC</span><span>MATLAB</span>
           </div>
-          <a href="#" class="project-link">Preview <i class="fas fa-arrow-right"></i></a>
+          <a href="#about" class="project-link">Research &amp; details <i class="fas fa-arrow-right"></i></a>
         </div>
       </div>
     </section>
@@ -568,31 +568,31 @@
     <!-- ABOUT + SKILLS (combined) -->
     <section id="about" class="about-skills">
       <div class="about-text">
-        <h2>👨‍💻 About me</h2>
-        <p>I'm Alex — a developer and designer with 6+ years of experience building products for startups and agencies. I love turning complex problems into simple, elegant interfaces.</p>
-        <p>I focus on performance, accessibility, and clean code. When I'm not coding, I'm probably hiking or experimenting with 3D printing.</p>
+        <h2>About Me</h2>
+        <p>I'm <strong>Vivek Sudam Kurle</strong>, a final-year B.Tech Electronics &amp; Telecommunication student at <strong>Vidyalankar Institute of Technology, Mumbai</strong> (CGPA: 8.1 / 10.0). I previously completed a 6-month RTL Design Internship at <strong>Namaste FPGA Technology</strong> building PCIe PHY Gen1/Gen2 LTSSM controllers.</p>
+        <p>I enjoy bridging digital RTL, SystemVerilog verification, and custom CMOS analog IC design — backed by an IEEE-submitted EMG gesture recognition paper, ongoing switched-capacitor analog NN research, CHIPCRAFT Cadence VLSI training, and 1st place at the BITS Pilani Goa ERC Hackathon.</p>
       </div>
       <div class="skill-list">
-        <h3>Core skills</h3>
-        <div class="skill-item"><i class="fab fa-js"></i> JavaScript / TypeScript</div>
-        <div class="skill-item"><i class="fab fa-react"></i> React & Next.js</div>
-        <div class="skill-item"><i class="fab fa-node"></i> Node.js / Express</div>
-        <div class="skill-item"><i class="fas fa-database"></i> PostgreSQL / MongoDB</div>
-        <div class="skill-item"><i class="fas fa-pencil-ruler"></i> UI/UX & Figma</div>
+        <h3>Core VLSI Skills</h3>
+        <div class="skill-item"><i class="fas fa-code"></i> Verilog, VHDL &amp; SystemVerilog</div>
+        <div class="skill-item"><i class="fas fa-check-double"></i> SVA Assertions, CRV &amp; UVM</div>
+        <div class="skill-item"><i class="fas fa-wave-square"></i> Cadence Virtuoso (180nm CMOS)</div>
+        <div class="skill-item"><i class="fas fa-microchip"></i> Xilinx Vivado, FPGA &amp; STA / CDC</div>
+        <div class="skill-item"><i class="fas fa-terminal"></i> Python, MATLAB, C &amp; Linux</div>
       </div>
     </section>
 
     <!-- CONTACT / FOOTER -->
     <section id="contact" class="contact-section">
-      <h2>Let’s create something great</h2>
-      <p>I’m currently available for freelance projects and collaborations. Reach out and let’s talk.</p>
+      <h2>Let’s Build Silicon Together</h2>
+      <p>Actively seeking a 6-month VLSI / RTL / Verification / Mixed-Signal internship (Jan–June 2027) in Pune, Bengaluru, Hyderabad, or Mumbai.</p>
       <div class="contact-links">
-        <a href="#"><i class="fas fa-envelope"></i> alex@portfolio.dev</a>
-        <a href="#"><i class="fab fa-github"></i> github/alexrivera</a>
-        <a href="#"><i class="fab fa-linkedin"></i> linkedin/in/alexrivera</a>
+        <a href="mailto:vivekkurle7@gmail.com"><i class="fas fa-envelope"></i> vivekkurle7@gmail.com</a>
+        <a href="https://github.com/kurlevivek1-prog" target="_blank" rel="noopener"><i class="fab fa-github"></i> github.com/kurlevivek1-prog</a>
+        <a href="https://linkedin.com/in/vivek-kurle-b045462b4" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> linkedin.com/in/vivek-kurle-b045462b4</a>
       </div>
       <div class="copyright">
-        <i class="fas fa-copyright"></i> 2025 Alex Rivera — built with <i class="fas fa-heart" style="color: #f9a8d4;"></i>
+        <i class="fas fa-copyright"></i> 2026 Vivek Sudam Kurle — VLSI &amp; RTL Engineering Portfolio
       </div>
     </section>
   </div>
