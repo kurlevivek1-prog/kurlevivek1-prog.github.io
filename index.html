@@ -184,12 +184,21 @@
       width: 280px;
       height: 280px;
       border-radius: 50%;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
       box-shadow: 20px 20px 40px rgba(0, 20, 40, 0.1), -10px -10px 30px #ffffff;
       margin: 0 auto;
       border: 4px solid white;
+    }
+
+    .avatar-circle img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.04);
+      display: block;
     }
 
     .avatar-circle i {
@@ -509,7 +518,7 @@
       </div>
       <div class="hero-avatar">
         <div class="avatar-circle">
-          <i class="fas fa-microchip"></i>
+          <img src="profile.jpg" alt="Vivek Sudam Kurle">
         </div>
       </div>
     </section>
